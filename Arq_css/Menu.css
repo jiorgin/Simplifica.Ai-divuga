@@ -1,0 +1,26 @@
+
+.menus{
+    display: block;
+    text-align: center;
+    background: white !important;
+    margin-top: 0;
+    position: sticky;
+    border: solid purple 1px;
+}
+li{
+    margin-left: 50px;
+    margin-top: 0;
+    display: inline-block;
+    padding: 100px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+img{
+    margin-top: 60px;
+    float: left;
+    display: block;
+    width: 200px;
+    height: 100px;
+}

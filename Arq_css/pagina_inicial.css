@@ -1,0 +1,463 @@
+*{
+    box-sizing: border-box;
+}
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Math&family=Playwrite+AU+QLD:wght@100..400&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+
+body{
+    margin: 0;
+}
+
+.navbar{
+    height: 120px;
+    background: white;
+    display: flex;
+    flex-flow:row wrap ;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    position: fixed;
+    /* border: solid purple 1px; */
+
+}
+/* .linguiça{
+    padding: 120px;
+    background-color: silver;
+    width: 100%;
+} */
+.logo{
+    flex: 20%;
+    text-align: center;
+    margin-left: 5%;
+}
+
+.menu{
+    flex: 70%;
+    text-align: right;
+    padding: 20px;
+}
+.menu a{
+    text-decoration: none;
+    font-size:  20px;
+    padding: 20px 16px;    
+    color: #0d0080 ;
+    font-family: "Space Mono", monospace;
+}
+.menu a:hover{
+    color:rgba(44, 138, 245, 0.966);
+    padding: 21px 17px ;
+    border-top:solid 3px #950074 ;
+}
+#botao{
+    background: #950074 ;
+    padding: 20px;
+    border-radius: 20px;
+    color: white;
+    margin-right: 10%;
+    margin-left: 5%;
+}
+#botao:hover{
+    border: none;
+    background: #003f53;
+}
+.header{
+    background: linear-gradient(180deg, white, #67e9ff, white) ;
+    display: flex;
+    flex-flow: row wrap;
+    padding-bottom: 5%;
+}
+.headline{
+    flex: 40%;
+    margin-top: 5%;
+    margin-left: 10%;
+    /* border: solid 1px; */
+    justify-content: center;
+    align-items: center;
+    
+}
+.img-headline{
+    margin-right: 10%;
+    flex: 40%;
+    /* border: solid 1px; */
+}
+#robo{
+    width: 500px;
+}
+.headline h2{
+    font-weight: 900;
+    font-size: 20px ;
+    color: #003f53;
+    padding: 0%;
+    margin-top: 0%;
+}
+.headline p{
+    color: gray;
+    text-align: left;
+}
+.contact-btn{
+    padding: 20px;
+    color: gray;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+.contact-btn:hover{
+    background: #54caff;
+    color: white;
+    border-radius: 15px;
+}
+section{
+    background: white;
+    padding: 0px;
+    padding-top:5%;
+    flex-flow: row wrap;
+    display: block;
+    padding-bottom: 10%;
+    padding-left: 5%;
+    /* border: solid 1px ; */
+}
+/* h2{
+    width: 100%;
+    font-size: 50px ;
+    font-weight: bold;
+    color: #003f53;
+    text-align: center;
+    margin-top: 0%;
+} */
+#tit-serv{
+  --s: 0.1em;   /* the thickness of the line */
+  --c: #950074; /* the color */
+  
+  color: #0000;
+  padding-bottom: var(--s);
+  background: 
+    linear-gradient(90deg,var(--c) 50%,#003f53 0) calc(100% - var(--_p,0%))/200% 100%,
+    linear-gradient(var(--c) 0 0) 0% 100%/var(--_p,0%) var(--s) no-repeat;
+  -webkit-background-clip: text,padding-box;
+          background-clip: text,padding-box;
+  transition: 0.5s;
+  text-align: center;
+}
+#tit-serv:hover {--_p: 100%}
+
+    
+.headline h2{
+    font-size: 80px;
+}
+/* body {
+  height: 100vh;
+  margin: 0;
+  display: grid;
+  place-content: center;
+} */
+#tit-serv {
+  font-family: system-ui, sans-serif;
+  font-size: 50px;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+.serviços{
+    display:flex;
+    margin-top: 0%;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    /* border: solid 1px black; */
+}
+.card{
+    display: inline-block;
+    width: 30%;
+    height: 300px;
+    padding: 40px;
+    margin: 1%;
+    margin-top: 3%;
+    border: solid 1px #a53266;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.card h3{
+    text-align: center;
+}
+.card-oculto{
+    display: none;
+}
+.card:hover{
+    background: #950074;
+    color: white;
+    padding: 40px;
+    height: auto;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.card:hover .card-text{
+    display: none;
+}
+.card:hover .card-oculto{
+    display: block;
+}
+footer{
+    margin-top: 100px;
+    height: 500px;
+    background-image: url("../fundos\ imagens/foot.jpeg");
+    background-position: center;
+    background-size: cover;
+    border-top: #950074 solid 5px;
+    text-align: center;
+    margin-bottom: 0%;
+    
+}
+.logo-rodape{
+    padding: 100px;
+    padding-bottom: 0%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.wpp{
+    width: 100px;
+    height: 100px;
+    position: fixed;
+    max-width: 100px;
+}
+.card-text h3{
+    color: #950074;
+}
+.card-text p{
+    color: gray;
+}
+.icon{
+    margin-left: 42%;
+}
+.sobre-nos{
+    padding: 0px;
+    padding-top:5%;
+    display: flex;
+    background: white;
+    margin-left: 5%;
+    margin-right: 5%; 
+    
+}
+.text{
+    font-size: 22px;
+    float: right;
+    width: 60%;
+    margin-left: 2%;
+    margin-top: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.yong{
+    margin-top: 5%;
+    object-position: center;
+    justify-content: center;
+    width: 450px;
+    height: 500px; 
+    float: left; 
+    overflow: hidden;  
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+
+.yong img{
+    display: block;
+    width: 450px;
+    float: left;
+    height: 500px;
+}
+.sobre_nosII{
+    padding: 0px;
+    padding-top:2%;
+    display: flex;
+    background: white;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+.foto{
+    margin-left: 0%;
+    margin-top: 0%;
+    width: 40%;
+    height: 500px;
+    float: left; 
+    overflow: hidden;  
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+
+.foto img{
+    display: flex;
+    width: auto;
+    height: 500px;
+    float: left;  
+}
+.text_II{
+    font-size: 22px;
+    float: right;
+    width: 57%;
+    margin-right: 2%;
+    margin-top: 0;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+/* Smartphones (600px para baixo) */
+@media only screen and (max-width: 600px) {    
+    .menu{
+        display: none;
+    }
+    .headline{
+        text-align: center;
+        width: 100%;
+        margin-left: 2%;
+    }
+    #robo{
+        display: none;
+    }
+    .logo{
+        width: 100%;
+    }
+    .card{
+        margin-right: 2%;
+        width: 100%;;
+        height: 200px;
+    }
+    .card p{
+        display: none;
+    }
+    #tit-serv{
+        font-size: 35px;
+    }
+    .serviços{
+        margin-right: 2%;
+        flex-direction: column;
+    }
+    .tit{
+        font-size: 70px;
+        text-align: center;
+    }
+    .headline p{
+        text-align: center;
+    }
+   .yong{
+        display: none ;
+    }
+    .sobre-nos{
+        text-align: justify;
+        margin-left: 0%;
+        margin-right: 0%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        width: 100%;
+        padding: 2% 0% 2% 0%;
+    }
+    .sobre_nosII{
+        display: none;
+
+    }
+    .foto{
+        display: none;
+    }
+    }
+
+
+/*Dispostivos Médios (Tablets deitados, 768px para cima) */
+@media (min-width: 601px) and (max-width: 1024px) {
+     .menu{
+        display: none;
+    }
+      .headline{
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+        margin-left: 2%;
+    }
+    #robo{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 400px ;
+        height: 400px;
+        /* border: solid 1px purple; */
+        margin-left: 28%;
+    }
+    /* .card p{
+        display: none;
+    } */
+    .card h3{
+        margin: 0px !important;
+        /* border: solid 1px purple; */
+    }
+    .serviços{
+        flex-direction: column;
+    }
+    .card{
+        flex-direction: column;
+        margin-top: 0% !important;
+        /* border: solid 1px purple; */
+        margin-right: 2%;
+        margin-left: 2%;
+        width: 100%;;
+    }
+    .icon{
+        /* border: solid 1px purple; */
+        margin-left: 45%;
+
+    }
+    .yong{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        width: 35%;
+        
+    }
+} 
+@media (min-width: 1025px) and (max-width: 1249px) {
+       #robo{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 400px ;
+        height: 400px;
+        /* border: solid 1px purple; */
+        margin-left: 28%;
+    }
+    .serviços{
+        display: flex;
+    }
+    .card{
+        /* display: flex; */
+        /* flex-direction: column;    */
+        margin-top: 0% !important;
+        /* border: solid 1px purple; */
+        margin-right: 2%;
+        margin-left: 2%;
+        width: 28%;
+        /* height: 60% ; */
+    }
+    /* .card-text p{
+        display: none;
+    } */
+        .yong{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        width: 35%;
+        
+    }
+
+}
+   
+/* Dispostivos Largos (laptops/desktops, 992px para cima) */
+/* @media only screen and (min-width: 992px) {  
+   
+    }
+} */
+  
+/* Super Largos (Telas maiores laptops, desktops e até TVs, 1200px para cima) */
+/* @media only screen and (min-width: 1200px) {
+     
+    } */
